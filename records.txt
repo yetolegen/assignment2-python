@@ -1,0 +1,8 @@
+Raphinha;La Liga;no title;6;LAL-2301
+Raphinha;La Liga;champion;18;LAL-2401
+Yamal;La Liga;champion;9;LAL-2402
+Mbappe;Ligue 1;champion;27;LIG-2301
+Mbappe;La Liga;no title;31;LAL-2403
+Alvarez;Premier League;champion;11;EPL-2301
+Alvarez;La Liga;no title;17;LAL-2404
+Son;Premier League;no title;17;EPL-2302

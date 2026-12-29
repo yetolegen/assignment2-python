@@ -1,0 +1,5 @@
+Topic: Sports, league goals per player season
+Number of records: 8
+Total: 136 goals
+Smallest: 6 goals
+Largest: 31 goals

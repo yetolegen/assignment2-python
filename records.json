@@ -1,0 +1,65 @@
+[
+  {
+    "name": "Raphinha",
+    "category": "La Liga",
+    "status": "no title",
+    "value": 6,
+    "code": "LAL-2301"
+  },
+  {
+    "name": "Raphinha",
+    "category": "La Liga",
+    "status": "champion",
+    "value": 18,
+    "code": "LAL-2401"
+  },
+  {
+    "name": "Yamal",
+    "category": "La Liga",
+    "status": "champion",
+    "value": 9,
+    "code": "LAL-2402"
+  },
+  {
+    "name": "Mbappe",
+    "category": "Ligue 1",
+    "status": "champion",
+    "value": 27,
+    "code": "LIG-2301"
+  },
+  {
+    "name": "Mbappe",
+    "category": "La Liga",
+    "status": "no title",
+    "value": 31,
+    "code": "LAL-2403"
+  },
+  {
+    "name": "Alvarez",
+    "category": "Premier League",
+    "status": "champion",
+    "value": 11,
+    "code": "EPL-2301"
+  },
+  {
+    "name": "Alvarez",
+    "category": "La Liga",
+    "status": "no title",
+    "value": 17,
+    "code": "LAL-2404"
+  },
+  {
+    "name": "Son",
+    "category": "Premier League",
+    "status": "no title",
+    "value": 17,
+    "code": "EPL-2302"
+  },
+  {
+    "name": "Son",
+    "category": "Premier League",
+    "status": "no title",
+    "value": 7,
+    "code": "EPL-2402"
+  }
+]
